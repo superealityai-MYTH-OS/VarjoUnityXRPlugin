@@ -28,7 +28,7 @@ The occlusion subsystem allows controlling the environment depth occlusion.
 
 - Create or open a Unity project. See [Unity XR SDK Compatibility page](https://developer.varjo.com/docs/unity-xr-sdk/compatibility) for compatible Unity editor and render pipeline versions.
 - Open Window -> Package Manager.
-- Click the '+' icon in the top left corner, select 'Add Package from git URL' and input the URL to the Varjo XR package repository: [https://github.com/varjocom/VarjoUnityXRPlugin.git](https://github.com/varjocom/VarjoUnityXRPlugin.git).
+- Click the '+' icon in the top left corner, select 'Add Package from git URL' and input the URL to the Varjo XR package repository: [https://github.com/superealityai-MYTH-OS/VarjoUnityXRPlugin.git](https://github.com/superealityai-MYTH-OS/VarjoUnityXRPlugin.git).
 Alternatively, if you want to install the package from a local copy, you can select 'Add package from disk' and navigate to the package.json file inside the Varjo XR package.
 - In 'Project Settings' -> 'XR Plug-in Management', Select 'Varjo' from the list of Plug-in providers.
 - To set up tracking, select 'GameObject' -> 'XR' -> 'Convert Main Camera To XR Rig' from Unity’s main menu. For more information on how to migrate an existing Unity scene, see [Configuring your Unity Project for XR](https://docs.unity.cn/Manual/configuring-project-for-xr.html).
